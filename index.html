@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AlloSoinDomicile - Soins de Santé à Domicile à Rabat</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description"
+    content="AlloSoinDomicile offre des services professionnels de soins infirmiers, d'assistance aux personnes âgées et de garde à domicile à Rabat, Salé et Témara.">
+  <meta name="keywords"
+    content="soins à domicile, infirmière Rabat, garde malade Rabat, soins personnes âgées, AlloSoinDomicile">
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Theme early load script -->
+  <script>
+    (function () {
+      const savedTheme = localStorage.getItem('allosoindomicile-theme');
+      if (savedTheme) {
+        document.documentElement.setAttribute('data-theme', savedTheme);
+      } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path
+            d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+          <line x1="12" y1="9" x2="12" y2="15" />
+          <line x1="9" y1="12" x2="15" y2="12" />
+        </svg>
+        <span>AlloSoinDomicile</span>
+      </a>
+
+      <div class="header-actions">
+        <!-- Theme Switcher -->
+        <div class="theme-switcher">
+          <button class="theme-btn" id="theme-btn" aria-label="Changer de thème">
+            <i class="fas fa-palette"></i>
+          </button>
+          <div class="theme-dropdown" id="theme-dropdown">
+            <button class="theme-opt active" data-theme="blue">
+              <span class="theme-dot blue"></span>Bleu Care
+            </button>
+            <button class="theme-opt" data-theme="green">
+              <span class="theme-dot green"></span>Émeraude
+            </button>
+            <button class="theme-opt" data-theme="purple">
+              <span class="theme-dot purple"></span>Améthyste
+            </button>
+            <button class="theme-opt" data-theme="dark">
+              <span class="theme-dot dark"></span>Mode Sombre
+            </button>
+          </div>
+        </div>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Menu principal">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+
+      <nav class="nav" id="nav">
+        <a href="#home" class="nav-link active">Accueil</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#about" class="nav-link">À Propos</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="book.html" class="btn btn-primary header-cta">Prendre RDV</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Soins de Santé à Domicile Professionnels à Rabat</h1>
+        <p>Des soins attentionnés, fiables et personnalisés dispensés par notre équipe certifiée dans le confort et la
+          dignité de votre maison.</p>
+        <div class="hero-actions">
+          <a href="book.html" class="btn btn-primary">Prendre RDV <i class="fas fa-calendar-alt"></i></a>
+          <a href="#services" class="btn btn-outline">Nos Services</a>
+        </div>
+      </div>
+      <div class="hero-image-wrapper">
+        <div class="hero-image-container">
+          <img src="assets/hero_caregiver.png"
+            alt="Infirmière professionnelle de AlloSoinDomicile aidant une personne âgée à marcher">
+        </div>
+        <div class="hero-badge">
+          <span class="count">500+</span>
+          <span class="label">Patients<br>Accompagnés</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services-section section-padding" id="services">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="badge">Nos Services</span>
+        <h2>Des Soins Adaptés à Vos Besoins</h2>
+        <p>Nous offrons une gamme complète de soins médicaux et d'assistance de vie quotidienne sur mesure pour assurer
+          le bien-être de vos proches.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service Card 1 -->
+        <div class="service-card">
+          <img src="assets/service_elderly.jpg" alt="Soins aux Personnes Âgées" class="service-image">
+          <h3>Soins aux Personnes Âgées</h3>
+          <p>Soutien quotidien complet et soins attentionnés pour préserver l'autonomie, l'hygiène et le confort
+            physique et moral des aînés.</p>
+        </div>
+
+        <!-- Service Card 2 -->
+        <div class="service-card">
+          <img src="assets/service_nursing.jpg" alt="Soins Infirmiers à Domicile" class="service-image">
+          <h3>Soins Infirmiers à Domicile</h3>
+          <p>Administration de traitements, pansements simples et complexes, injections et suivi médical rigoureux par
+            nos infirmiers diplômés d'État.</p>
+        </div>
+
+        <!-- Service Card 3 -->
+        <div class="service-card">
+          <img src="assets/service_daily.jpg" alt="Aide à la Vie Quotidienne" class="service-image">
+          <h3>Aide à la Vie Quotidienne</h3>
+          <p>Accompagnement chaleureux dans les activités de tous les jours : aide à la préparation des repas, courses
+            et tâches ménagères légères.</p>
+        </div>
+
+        <!-- Service Card 4 -->
+        <div class="service-card">
+          <img src="assets/service_hygiene.jpg" alt="Assistance à l'Hygiène" class="service-image">
+          <h3>Assistance à l'Hygiène</h3>
+          <p>Aide délicate à la toilette, au bain, à l'habillage et aux soins de confort corporel pour garantir une
+            hygiène irréprochable au quotidien.</p>
+        </div>
+
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Caregivers Showcase Section -->
+  <section class="caregivers-section section-padding" id="about">
+    <div class="container">
+      <div class="caregivers-layout">
+        <div class="caregivers-info">
+          <span class="badge">Notre Personnel</span>
+          <h2>Soignants Qualifiés & Compassionnels</h2>
+          <p>Chez AlloSoinDomicile, nous sélectionnons nos infirmiers et auxiliaires de vie pour leurs compétences
+            cliniques exceptionnelles ainsi que pour leurs qualités humaines : empathie, patience et dévouement
+            professionnel.</p>
+          <ul class="benefits-list">
+            <li class="benefit-item">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+              Infirmiers et auxiliaires de vie certifiés
+            </li>
+            <li class="benefit-item">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+              Formation continue aux protocoles d'hygiène et de sécurité
+            </li>
+            <li class="benefit-item">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+              Plans de soins personnalisés validés médicalement
+            </li>
+          </ul>
+        </div>
+
+        <div class="caregivers-grid">
+          <!-- Caregiver 1 -->
+          <div class="caregiver-card">
+            <div class="caregiver-img">
+              <img
+                src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=400&h=400&q=80"
+                alt="Abdessamad - aide soignant">
+            </div>
+            <div class="caregiver-body">
+              <h3>Abdessamad</h3>
+              <span class="title">aide soignant</span>
+            </div>
+          </div>
+
+          <!-- Caregiver 2 -->
+          <div class="caregiver-card">
+            <div class="caregiver-img">
+              <img src="hiba.png" alt="Hiba - infirmière polyvalente">
+            </div>
+            <div class="caregiver-body">
+              <h3>Hiba</h3>
+              <span class="title">infirmière polyvalente</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials-section section-padding">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="badge">Témoignages</span>
+        <h2>Ce que disent nos familles</h2>
+        <p>La satisfaction de nos patients et de leurs familles est notre plus belle récompense. Découvrez leurs retours
+          d'expérience.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card">
+          <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+              class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-quote">"L'infirmière de AlloSoinDomicile qui s'occupe de mon père est d'une patience et
+            d'une douceur admirables. Son professionnalisme nous rassure énormément au quotidien."</p>
+          <h4 class="testimonial-author">Fatima Zahra</h4>
+          <span class="testimonial-loc">Fille de patient, Hay Riad</span>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card">
+          <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+              class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-quote">"Suite à l'opération de ma mère, nous avons fait appel à AlloSoinDomicile. Les
+            soins post-opératoires ont été parfaits et la convalescence s'est déroulée dans d'excellentes conditions."
+          </p>
+          <h4 class="testimonial-author">Omar B.</h4>
+          <span class="testimonial-loc">Fils de patient, Témara</span>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card">
+          <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+              class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-quote">"Un service d'aide à l'hygiène et de compagnie irréprochable. La garde-malade est
+            devenue une véritable amie pour ma grand-mère. Je recommande vivement !"</p>
+          <h4 class="testimonial-author">Leila K.</h4>
+          <span class="testimonial-loc">Fille de patient, Salé</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- Contact Section -->
+  <section class="contact-section section-padding" id="contact">
+    <div class="container">
+      <div class="contact-card">
+        <div class="contact-info-panel">
+          <h2>Contactez-nous</h2>
+          <div class="contact-items">
+            <!-- Item 1 -->
+            <div class="contact-item">
+              <div class="contact-icon-box">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="contact-item-details">
+                <h4>Notre Emplacement</h4>
+                <p>Rabat, CYM, El Massira</p>
+              </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="contact-item">
+              <div class="contact-icon-box">
+                <i class="fas fa-phone-alt"></i>
+              </div>
+              <div class="contact-item-details">
+                <h4>Téléphone</h4>
+                <p>+212 602 697 755</p>
+              </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="contact-item">
+              <div class="contact-icon-box">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="contact-item-details">
+                <h4>Adresse Email</h4>
+                <p><a href="mailto:rammahabdoo@gmail.com">rammahabdoo@gmail.com</a></p>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <a href="https://wa.me/212602697755" target="_blank" class="btn btn-whatsapp"><i
+                class="fab fa-whatsapp"></i> Écrivez-nous sur WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="contact-visual-panel">
+          <div class="contact-badge-247">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <div>
+              <h4>Assistance 24h/24 & 7j/7</h4>
+              <p>Toujours prêts à intervenir pour vos urgences</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="footer-logo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+              <line x1="12" y1="9" x2="12" y2="15" />
+              <line x1="9" y1="12" x2="15" y2="12" />
+            </svg>
+            <span>AlloSoinDomicile</span>
+          </a>
+          <p class="footer-desc">L'excellence des soins de santé à domicile pour la communauté de Rabat. Dédié à votre
+            santé et à votre bien-être avec professionnalisme et compassion.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/212602697755" target="_blank" class="social-link" aria-label="WhatsApp"><i
+                class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>Nos Services</h3>
+          <ul class="footer-links">
+            <li><a href="#services" class="footer-link">Soins aux Personnes Âgées</a></li>
+            <li><a href="#services" class="footer-link">Soins Infirmiers à Domicile</a></li>
+            <li><a href="#services" class="footer-link">Aide à la Vie Quotidienne</a></li>
+            <li><a href="#services" class="footer-link">Assistance à l'Hygiène</a></li>
+
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Ressources</h3>
+          <ul class="footer-links">
+            <li><a href="#home" class="footer-link">Accueil</a></li>
+            <li><a href="#services" class="footer-link">Nos Prestations</a></li>
+            <li><a href="#about" class="footer-link">Qui Sommes-Nous</a></li>
+            <li><a href="#contact" class="footer-link">Nous Contacter</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Compagnie</h3>
+          <ul class="footer-links">
+            <li><a href="#about" class="footer-link">À Propos</a></li>
+            <li><a href="#" class="footer-link">Carrières</a></li>
+            <li><a href="#" class="footer-link">Mentions Légales</a></li>
+            <li><a href="#" class="footer-link">Politique de Confidentialité</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 AlloSoinDomicile. Tous droits réservés.</p>
+        <p>Soins de santé à domicile professionnels à Rabat-Salé-Témara.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp floating button -->
+  <a href="https://wa.me/212602697755" target="_blank" class="whatsapp-float" aria-label="WhatsApp Contact Direct">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="app.js"></script>
+</body>
+
+</html>

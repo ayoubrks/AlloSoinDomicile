@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Réserver un Soin à Domicile - AlloSoinDomicile</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description"
+    content="Prenez rendez-vous en ligne pour vos soins de santé à domicile à Rabat, Salé et Témara avec l'équipe de AlloSoinDomicile.">
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Theme early load script -->
+  <script>
+    (function () {
+      const savedTheme = localStorage.getItem('allosoindomicile-theme');
+      if (savedTheme) {
+        document.documentElement.setAttribute('data-theme', savedTheme);
+      } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path
+            d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+          <line x1="12" y1="9" x2="12" y2="15" />
+          <line x1="9" y1="12" x2="15" y2="12" />
+        </svg>
+        <span>AlloSoinDomicile</span>
+      </a>
+
+      <div class="header-actions">
+        <!-- Theme Switcher -->
+        <div class="theme-switcher">
+          <button class="theme-btn" id="theme-btn" aria-label="Changer de thème">
+            <i class="fas fa-palette"></i>
+          </button>
+          <div class="theme-dropdown" id="theme-dropdown">
+            <button class="theme-opt active" data-theme="blue">
+              <span class="theme-dot blue"></span>Bleu Care
+            </button>
+            <button class="theme-opt" data-theme="green">
+              <span class="theme-dot green"></span>Émeraude
+            </button>
+            <button class="theme-opt" data-theme="purple">
+              <span class="theme-dot purple"></span>Améthyste
+            </button>
+            <button class="theme-opt" data-theme="dark">
+              <span class="theme-dot dark"></span>Mode Sombre
+            </button>
+          </div>
+        </div>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Menu principal">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+
+      <nav class="nav" id="nav">
+        <a href="index.html#home" class="nav-link">Accueil</a>
+        <a href="index.html#services" class="nav-link">Services</a>
+        <a href="index.html#about" class="nav-link">À Propos</a>
+        <a href="index.html#contact" class="nav-link">Contact</a>
+        <a href="book.html" class="btn btn-primary header-cta">Prendre RDV</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Booking Section -->
+  <section class="booking-section">
+    <div class="container">
+      <div class="booking-header">
+        <h1>Réserver Votre Soin à Domicile</h1>
+        <p>Assistance médicale professionnelle dans le confort de votre maison. Remplissez le formulaire ci-dessous pour
+          planifier l'intervention de notre équipe.</p>
+      </div>
+
+      <div class="booking-container">
+        <!-- Main Form Column -->
+        <main class="booking-card">
+          <form id="booking-form">
+            <!-- Step 1: Personal Information -->
+            <div class="form-group-section">
+              <div class="form-section-title">
+                <i class="far fa-user-circle"></i>
+                <h3>Informations Personnelles</h3>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="first-name">Prénom *</label>
+                  <input type="text" id="first-name" placeholder="Jean" required>
+                </div>
+                <div class="form-field">
+                  <label for="last-name">Nom *</label>
+                  <input type="text" id="last-name" placeholder="Dupont" required>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="email">Adresse Email</label>
+                  <input type="email" id="email" placeholder="jean.dupont@example.com">
+                </div>
+                <div class="form-field">
+                  <label for="phone">Numéro de Téléphone *</label>
+                  <input type="tel" id="phone" placeholder="+212 600 000 000" required>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 2: Service & Location -->
+            <div class="form-group-section">
+              <div class="form-section-title">
+                <i class="fas fa-briefcase-medical"></i>
+                <h3>Service & Emplacement</h3>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field full-width">
+                  <label for="service-type">Type de Service *</label>
+                  <select id="service-type" required>
+                    <option value="" disabled selected>Sélectionner un service de soins</option>
+                    <option value="Soins aux Personnes Âgées">Soins aux Personnes Âgées</option>
+                    <option value="Soins Infirmiers à Domicile">Soins Infirmiers à Domicile</option>
+                    <option value="Aide à la Vie Quotidienne">Aide à la Vie Quotidienne</option>
+                    <option value="Assistance à l'Hygiène">Assistance à l'Hygiène</option>
+
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field full-width">
+                  <label for="address">Adresse de Résidence à Rabat *</label>
+                  <textarea id="address"
+                    placeholder="Appartement, Étage, Immeuble, Quartier (ex: Hay Riad, Souissi, Agdal...)"
+                    required></textarea>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 3: Schedule -->
+            <div class="form-group-section">
+              <div class="form-section-title">
+                <i class="far fa-calendar-alt"></i>
+                <h3>Planification</h3>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="appointment-date">Date Souhaitée *</label>
+                  <input type="date" id="appointment-date" required>
+                </div>
+                <div class="form-field">
+                  <label for="appointment-time">Heure Souhaitée *</label>
+                  <input type="time" id="appointment-time" required>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 4: Additional Notes -->
+            <div class="form-group-section">
+              <div class="form-section-title">
+                <i class="fas fa-notes-medical"></i>
+                <h3>Informations Complémentaires</h3>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field full-width">
+                  <label for="medical-notes">Besoins Médicaux Spécifiques</label>
+                  <textarea id="medical-notes"
+                    placeholder="Veuillez mentionner les allergies, traitements actuels, ou toute exigence médicale importante pour le patient..."></textarea>
+                </div>
+              </div>
+            </div>
+
+            <!-- Consent and Submit button -->
+            <div class="form-submit-container">
+              <button type="submit" class="btn btn-submit btn-primary">
+                <i class="fab fa-whatsapp"></i>
+                <span>Confirmer & Envoyer via WhatsApp</span>
+                <i class="fas fa-arrow-right"></i>
+              </button>
+              <p class="consent-text">En soumettant ce formulaire, vous acceptez d'être recontacté(e) pour organiser le
+                planning de soins de santé à domicile.</p>
+            </div>
+          </form>
+        </main>
+
+        <!-- Sidebar Column -->
+        <aside class="booking-sidebar">
+          <!-- Why Choose us Card -->
+          <div class="sidebar-card highlighted">
+            <h3>Pourquoi choisir AlloSoinDomicile ?</h3>
+            <div class="sidebar-benefits">
+              <div class="sidebar-benefit-item">
+                <i class="far fa-check-circle"></i>
+                <span>Infirmières Certifiées & Diplômées</span>
+              </div>
+              <div class="sidebar-benefit-item">
+                <i class="far fa-check-circle"></i>
+                <span>Plans de Soins Personnalisés</span>
+              </div>
+              <div class="sidebar-benefit-item">
+                <i class="far fa-check-circle"></i>
+                <span>Disponibilité 24h/24 & 7j/7 pour Urgences</span>
+              </div>
+              <div class="sidebar-benefit-item">
+
+
+              </div>
+            </div>
+          </div>
+
+          <!-- Service Area Card -->
+          <div class="sidebar-card">
+            <h3>Zone d'Intervention</h3>
+            <p class="map-description">Nous couvrons l'ensemble des quartiers de Rabat, Salé et Témara.</p>
+
+            <!-- Map Vector Mockup -->
+            <div class="map-container">
+              <!-- Custom Stylized Coastline Map Drawing -->
+              <svg class="map-svg-container" viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg">
+                <!-- Water Coast (Blue background) -->
+                <path d="M 0,90 Q 75,95 150,70 T 300,50 L 300,0 L 0,0 Z" fill="var(--map-water)" opacity="0.9" />
+                <!-- Sand Shore -->
+                <path d="M 0,90 Q 75,95 150,70 T 300,50" fill="none" stroke="var(--map-sand)" stroke-width="6" />
+                <!-- River Bouregreg dividing Rabat and Salé -->
+                <path d="M 140,75 Q 155,120 120,160 T 160,220" fill="none" stroke="var(--map-water)"
+                  stroke-width="14" />
+                <path d="M 140,75 Q 155,120 120,160 T 160,220" fill="none" stroke="var(--map-river)" stroke-width="6" />
+                <!-- Text Labels on Map -->
+                <text x="35" y="60" fill="var(--text-muted)" font-size="11" font-weight="bold" letter-spacing="1">OCÉAN
+                  ATLANTIQUE</text>
+                <text x="210" y="105" fill="var(--map-text)" font-size="12" font-weight="bold">SALÉ</text>
+                <text x="75" y="145" fill="var(--map-text)" font-size="12" font-weight="bold">RABAT</text>
+                <text x="45" y="195" fill="var(--map-text)" font-size="12" font-weight="bold">TÉMARA</text>
+              </svg>
+
+              <!-- Interactive Pin 1: Rabat Center (Main) -->
+              <div class="map-pin main-pin" style="left: 42%; top: 62%;"
+                data-area="Rabat (Agdal, Hay Riad, Souissi, Centre Ville)">
+                <i class="fas fa-location-dot fa-2x"></i>
+              </div>
+              <div class="map-tooltip" style="left: 42%; top: 62%;">Rabat (Centre)</div>
+
+              <!-- Interactive Pin 2: Salé -->
+              <div class="map-pin" style="left: 78%; top: 52%;" data-area="Salé (Tabriquet, Bettana, Sala Al Jadida)">
+                <i class="fas fa-location-pin fa-lg"></i>
+              </div>
+              <div class="map-tooltip" style="left: 78%; top: 52%;">Salé</div>
+
+              <!-- Interactive Pin 3: Témara -->
+              <div class="map-pin" style="left: 20%; top: 82%;" data-area="Témara (Harhoura, Wifaq, Centre)">
+                <i class="fas fa-location-pin fa-lg"></i>
+              </div>
+              <div class="map-tooltip" style="left: 20%; top: 82%;">Témara</div>
+            </div>
+          </div>
+
+          <!-- Help Callout -->
+          <div class="help-card">
+            <h4>Besoin d'aide immédiate ?</h4>
+            <a href="tel:+212602697755" class="help-phone">
+              <i class="fas fa-phone-volume"></i>
+              <span>+212 602 697 755</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="footer-logo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+              <line x1="12" y1="9" x2="12" y2="15" />
+              <line x1="9" y1="12" x2="15" y2="12" />
+            </svg>
+            <span>AlloSoinDomicile</span>
+          </a>
+          <p class="footer-desc">L'excellence des soins de santé à domicile pour la communauté de Rabat. Dédié à votre
+            santé et à votre bien-être avec professionnalisme et compassion.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/212602697755" target="_blank" class="social-link" aria-label="WhatsApp"><i
+                class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>Nos Services</h3>
+          <ul class="footer-links">
+            <li><a href="index.html#services" class="footer-link">Soins aux Personnes Âgées</a></li>
+            <li><a href="index.html#services" class="footer-link">Soins Infirmiers à Domicile</a></li>
+            <li><a href="index.html#services" class="footer-link">Aide à la Vie Quotidienne</a></li>
+            <li><a href="index.html#services" class="footer-link">Assistance à l'Hygiène</a></li>
+
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Ressources</h3>
+          <ul class="footer-links">
+            <li><a href="index.html#home" class="footer-link">Accueil</a></li>
+            <li><a href="index.html#services" class="footer-link">Nos Prestations</a></li>
+            <li><a href="index.html#about" class="footer-link">Qui Sommes-Nous</a></li>
+            <li><a href="index.html#contact" class="footer-link">Nous Contacter</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Compagnie</h3>
+          <ul class="footer-links">
+            <li><a href="index.html#about" class="footer-link">À Propos</a></li>
+            <li><a href="#" class="footer-link">Carrières</a></li>
+            <li><a href="#" class="footer-link">Mentions Légales</a></li>
+            <li><a href="#" class="footer-link">Politique de Confidentialité</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 AlloSoinDomicile. Tous droits réservés.</p>
+        <p>Soins de santé à domicile professionnels à Rabat-Salé-Témara.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
